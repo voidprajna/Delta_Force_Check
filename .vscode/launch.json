@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Wails (production)",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      "buildFlags": "-tags=production",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "showLog": false
+    }
+  ]
+}

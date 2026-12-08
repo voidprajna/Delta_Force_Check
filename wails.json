@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "DeltaForceCheck",
+  "outputfilename": "DeltaForceCheck",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "DeltaForceCheck"
+  },
+  "info": {
+    "companyName": "DeltaForceCheck",
+    "productName": "三角洲反作弊环境监测工具",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2024",
+    "comments": "三角洲行动反作弊环境检测工具"
+  }
+}
